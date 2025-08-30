@@ -2,7 +2,7 @@
 - [ ] Output JSON to communicate with machines
 - [ ] Download and update Game Porting Toolkit binary
 
-## Known issues
+## Known Issues
 - not possible to reset default prefix back to None without deleting the prefix
 
 ## Development
