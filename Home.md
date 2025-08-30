@@ -2,6 +2,9 @@
 - [ ] Output JSON to communicate with machines
 - [ ] Download and update Game Porting Toolkit binary
 
+## Known issues
+- not possible to reset default prefix back to None without deleting the prefix
+
 ## Development
 Git branching: https://conventional-branch.github.io
 
