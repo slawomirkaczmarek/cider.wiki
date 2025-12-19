@@ -1,5 +1,5 @@
 ## Roadmap
-- [ ] Output JSON to communicate with machines
+- [x] Output JSON to communicate with machines
 - [ ] Download and update Game Porting Toolkit binary
 
 ## Known Issues
