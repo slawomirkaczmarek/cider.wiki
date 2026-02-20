@@ -1,7 +1,7 @@
 ## Roadmap
 - [x] Output JSON to communicate with machines
 - [x] Download and update Game Porting Toolkit binary
-- [ ] Suppress Game Porting Toolkit console output
+- [x] Suppress Game Porting Toolkit console output
 - [ ] Build a release process
 
 ## Known Issues
