@@ -3,6 +3,8 @@
 - [x] Download and update Game Porting Toolkit binary
 - [x] Suppress Game Porting Toolkit console output
 - [ ] Build a release process
+- [ ] Move configuration to TOML
+- [ ] Add support for plain wine (+ DXVK)
 
 ## Known Issues
 - setting custom prefix dir through config does not check if the dir exists
