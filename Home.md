@@ -1,10 +1,9 @@
-## Roadmap
-- [x] Output JSON to communicate with machines
-- [x] Download and update Game Porting Toolkit binary
-- [x] Suppress Game Porting Toolkit console output
+## Whiteboard
 - [ ] Build a release process
-- [ ] Move configuration to TOML
-- [ ] Add support for plain wine (+ DXVK)
+- [ ] Move configuration to TOML - crate: https://docs.rs/toml_edit/latest/toml_edit/
+- [ ] Add support for plain wine (+ DXVK) - add runtime update verification (host list of supported versions), .app rename on download, runtime selection per prefix, updates of both runtimes and libraries
+- [ ] Shortcuts for run command - preselected prefix and command to run
+- [ ] Review and further standardize output - both text and JSON
 
 ## Known Issues
 - setting custom prefix dir through config does not check if the dir exists
